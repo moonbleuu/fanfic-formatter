@@ -1,0 +1,105 @@
+@import "tailwindcss";
+
+/* ===== Neo-minimalism Design Tokens ===== */
+:root {
+  --color-surface-bg: #F5EEF8;
+  --color-surface-card: #EDE0F0;
+  --color-border: #D4C4DA;
+  --color-text-secondary: #B8A4C0;
+  --color-text-body: #8B7A93;
+  --color-text-title: #5C4D63;
+  --color-text-darkest: #3A2F3F;
+  --color-accent: #B8A4C0;
+
+  --radius-card: 16px;
+  --radius-sm: 8px;
+  --shadow-card: 0 4px 12px rgba(139, 122, 147, 0.1);
+  --shadow-card-hover: 0 6px 20px rgba(139, 122, 147, 0.15);
+
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 12px;
+  --spacing-lg: 16px;
+  --spacing-xl: 24px;
+  --spacing-xxl: 32px;
+}
+
+body {
+  margin: 0;
+  font-family: 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: var(--color-surface-bg);
+  color: var(--color-text-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Card base style */
+.card {
+  background: var(--color-surface-card);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.card:hover {
+  box-shadow: var(--shadow-card-hover);
+}
+.card:active {
+  transform: scale(0.98);
+}
+
+/* Button styles */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 8px 20px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  color: var(--color-text-darkest);
+}
+.btn:active {
+  transform: scale(0.97);
+}
+.btn-primary {
+  background: var(--color-text-darkest);
+  color: #fff;
+}
+.btn-primary:hover {
+  opacity: 0.9;
+}
+.btn-ghost {
+  background: transparent;
+  color: var(--color-text-body);
+}
+.btn-ghost:hover {
+  background: rgba(139, 122, 147, 0.08);
+}
+
+/* Input styles */
+.input {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  font-size: 14px;
+  background: #fff;
+  color: var(--color-text-darkest);
+  outline: none;
+  transition: border-color 0.15s ease;
+  box-sizing: border-box;
+}
+.input:focus {
+  border-color: var(--color-text-body);
+}
+
+/* Label */
+.label {
+  font-size: 12px;
+  color: var(--color-text-secondary);
+  margin-bottom: 4px;
+  display: block;
+}
